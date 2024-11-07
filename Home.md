@@ -4,4 +4,7 @@ Ir a la página de [LISTADO](https://github.com/emilioinsfran/Repreq02/wiki/List
 
 {https://github.com/users/emilioinsfran/projects/7}
 
+gh issue list 
+
+
 
